@@ -14,7 +14,7 @@ class WeatherApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
+      debugShowCheckedModeBanner:  false,
       title: 'Weather App',
       theme: AppTheme.lightTheme,
       home: const WeatherPage(),
